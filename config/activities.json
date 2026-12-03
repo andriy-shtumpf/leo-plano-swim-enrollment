@@ -1,0 +1,54 @@
+{
+    "maxBudgetCents": 42000,
+    "allowPartialEnrollment": true,
+    "activities": [
+        {
+            "activityNumber": "94060",
+            "name": "Swim Level 3 - Stroke Development",
+            "priority": 1,
+            "enabled": true,
+            "expectedPriceCents": 9600,
+            "startDate": "2027-01-05",
+            "endDate": "2027-01-28",
+            "days": ["Tuesday", "Thursday"],
+            "startTime": "18:00",
+            "endTime": "18:40"
+        },
+        {
+            "activityNumber": "94072",
+            "name": "Swim Level 3 - Stroke Development",
+            "priority": 2,
+            "enabled": true,
+            "expectedPriceCents": 9600,
+            "startDate": "2027-02-02",
+            "endDate": "2027-02-25",
+            "days": ["Tuesday", "Thursday"],
+            "startTime": "17:15",
+            "endTime": "17:55"
+        },
+        {
+            "activityNumber": "94085",
+            "name": "Swim Level 3 - Stroke Development",
+            "priority": 3,
+            "enabled": true,
+            "expectedPriceCents": 9600,
+            "startDate": "2027-03-02",
+            "endDate": "2027-04-01",
+            "days": ["Tuesday", "Thursday"],
+            "startTime": "17:15",
+            "endTime": "17:55"
+        },
+        {
+            "activityNumber": "94095",
+            "name": "Swim Level 3 - Stroke Development",
+            "priority": 4,
+            "enabled": true,
+            "expectedPriceCents": 11400,
+            "startDate": "2027-04-06",
+            "endDate": "2027-05-06",
+            "days": ["Tuesday", "Thursday"],
+            "startTime": "17:15",
+            "endTime": "17:55"
+        }
+    ]
+}

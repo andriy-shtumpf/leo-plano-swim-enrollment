@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+logs/
+screenshots/
+browser-profile/
+playwright-report/
+test-results/
+*.log

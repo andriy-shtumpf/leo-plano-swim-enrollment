@@ -1,0 +1,34 @@
+{
+  "name": "plano-swim-enrollment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "scheduler": "tsx src/scheduler.ts",
+    "scheduler:test": "tsx src/scheduler.ts --test",
+    "validate": "tsx src/validation.ts",
+    "prepare": "tsx src/prepare.ts",
+    "prepare:test": "tsx src/prepare.ts --test",
+    "simulate": "tsx src/simulation.ts",
+    "run": "tsx src/run.ts",
+    "enroll": "tsx src/prepare.ts",
+    "enroll:turbo": "tsx src/enroll-turbo.ts",
+    "enroll:turbo:test": "tsx src/enroll-turbo.ts --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "type": "module"
+}
